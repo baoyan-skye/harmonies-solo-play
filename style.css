@@ -493,3 +493,9 @@ body,#app{min-height:100vh;min-height:100svh}
 @media(max-width:380px){
  .game-wrap .placement-actions>button{min-width:0;padding:2px 4px;font-size:16px;line-height:1.1;white-space:normal}
 }
+
+.home-learning-note {
+  margin: 0 0 1rem;
+  color: var(--ink);
+  font: 1rem/1.65 system-ui, sans-serif;
+}
