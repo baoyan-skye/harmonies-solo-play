@@ -441,7 +441,8 @@ body,#app{min-height:100vh;min-height:100svh}
 
 /* One right-aligned toolbar includes the view switch and turn actions. */
 .game-wrap .game-toolbar{display:flex;justify-content:flex-end;align-items:center;flex-wrap:wrap;gap:8px;min-width:0}
-.game-wrap .game-toolbar>button{height:44px;min-height:44px;padding:6px 12px;line-height:1.2;white-space:nowrap;font-size:20px}
+.game-wrap .game-toolbar button{height:44px;min-height:44px;padding:6px 12px;line-height:1.2;white-space:nowrap;font-size:20px}
+.turn-edit-actions{display:inline-flex;align-items:center;gap:inherit}
 /* Fixed placement slots keep the board still through terrain and animal selection. */
 .game-wrap .mobile-hand{justify-content:flex-start;min-height:64px}
 .game-wrap .mobile-hand .pending{flex-wrap:nowrap;min-height:58px;min-width:0}
@@ -453,7 +454,7 @@ body,#app{min-height:100vh;min-height:100svh}
 .game-wrap .placement-guide{justify-content:space-between}
 .game-wrap .score-heading{align-items:center}
 .game-wrap .score-heading>.text{min-height:32px;padding:0 4px;font-size:18px;line-height:1.2}
-@media(max-width:760px){.game-wrap .game-toolbar{gap:6px}.game-wrap .game-toolbar>button{padding-inline:8px;font-size:18px}}
+@media(max-width:760px){.game-wrap .game-toolbar{gap:6px}.game-wrap .game-toolbar button{padding-inline:8px;font-size:18px}}
 .game-wrap .game-toolbar>[data-action="board-view"]{margin-right:auto}
 /* Available groups remain readable while the chosen group is being played. */
 .game-wrap .mobile-turnbox .supply-row:disabled{opacity:1;cursor:default}
@@ -495,7 +496,13 @@ body,#app{min-height:100vh;min-height:100svh}
 }
 
 .home-learning-note {
-  margin: 0 0 1rem;
-  color: var(--ink);
-  font: 1rem/1.65 system-ui, sans-serif;
+  max-width: 29em;
+  margin: 6px auto 2px;
+  padding-inline: 8px;
+  color: var(--muted);
+  font-family: inherit;
+  font-size: clamp(18px, 1.5vw, 22px);
+  line-height: 1.45;
+  text-align: center;
+  text-wrap: balance;
 }
